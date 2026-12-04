@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# keep the data folders, not the data
+data/*/*
+!data/*/.gitkeep
