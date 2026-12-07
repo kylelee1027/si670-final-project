@@ -4,3 +4,4 @@
 # keep the data folders, not the data
 data/*/*
 !data/*/.gitkeep
+__pycache__/
