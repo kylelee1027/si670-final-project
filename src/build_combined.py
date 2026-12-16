@@ -6,6 +6,9 @@ import pandas as pd
 
 # coarse object types shared across museums, first match wins
 # \b stops short words matching inside others ('cap' in 'landscape')
+""" NOTE FOR THE GRADERS 
+    We used Claude for this portion to help with some of the preprocessing and analysis for deciding which words to use for our bucketing
+"""
 type_rules = [
     ('photograph', r'photo|negative|daguerreotype|albumen|gelatin silver|cyanotype'),
     ('print', r'print|etching|engraving|lithograph|woodcut|woodblock|ephemera|poster|stencil|rubbing'),
